@@ -8,6 +8,7 @@
       "links": [
         { "name": "Instagram", "link": "https://instagram.com" },
         { "name": "Reddit", "link": "https://reddit.com" },
+        { "name": "WhatsApp", "link": "https://web.whatsapp.com" },
         { "name": "Bluesky", "link": "https://bsky.app" },
         { "name": "Twitter", "link": "https://twitter.com" }
       ]
@@ -17,8 +18,8 @@
       "links": [
         { "name": "GitHub", "link": "https://github.com" },
         { "name": "Hackatime", "link": "https://hackatime.hackclub.com" },
+        { "name": "GMail", "link": "https://mail.google.com/mail/u/1" }
         { "name": "HCB", "link": "https://hcb.hackclub.com" },
-        { "name": "HC Auth", "link": "https://auth.hackclub.com" }
       ]
     },
     {
