@@ -8,8 +8,8 @@ Originally going to be a terminal-inspired startpage, now just something that su
 
 - Customization with a JSON file
 - Many Themes!
-- Clock can be 24 or 12 hour
 - Fully Responsive (works on mobile)
+- Clock can be 24 or 12 hour
 - Simple Codebase
 
 ## Usage
@@ -112,3 +112,13 @@ This project was made with React, Tailwind, Vite and Bun.
 ## AI Usage
 
 No AI was used in the creation of this project.
+
+## Screenshots
+
+### Desktop
+
+![Desktop Preview](public/preview.png)
+
+### Mobile
+
+![Mobile Preview](public/preview-mobile.png)
